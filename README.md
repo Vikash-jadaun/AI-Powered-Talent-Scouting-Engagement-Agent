@@ -229,18 +229,7 @@ POST /process
 
 ---
 
-## Deployment
 
-Backend deployed on:
-
-* Render
-
-Frontend deployed on:
-
-* Streamlit Cloud / local
-Link: https://ai-powered-talent-scouting-engagement-agent-99ux343ndxjfefynq3.streamlit.app/
-
----
 
 ## Demo
 
